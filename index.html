@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>配置清單</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #1a73e8;
+            border-bottom: 3px solid #1a73e8;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+        h2 {
+            color: #0d47a1;
+            border-left: 5px solid #ffb300;
+            padding-left: 10px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #e0e0e0;
+            font-weight: 600;
+        }
+        .status-ok {
+            color: #00897b;
+            font-weight: bold;
+        }
+        .total-box {
+            background-color: #fff8e1;
+            padding: 15px;
+            border: 1px solid #ffcc80;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-weight: bold;
+            text-align: right;
+        }
+        .note {
+            background-color: #e3f2fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 25px;
+            border-left: 4px solid #42a5f5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <h1>🚀 i7-14700 數據工作站最終配置清單</h1>
+    <p style="font-style: italic; color: #555;">
+        本配置專為巨量資料分析、資安虛擬化及雲端運算設計，優先保障 VRAM 容量與 CPU 穩定性。
+    </p>
+
+    <h2>I. 核心運算與平台</h2>
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 25%;">品名</th>
+                <th style="width: 50%;">型號規格</th>
+                <th style="width: 25%;">單價 (NTD)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>處理器 (CPU)</td>
+                <td>Intel Core i7-14700 (20C/28T)</td>
+                <td>10,500</td>
+            </tr>
+            <tr>
+                <td>主機板 (MB)</td>
+                <td>MSI PRO Z790-P WIFI (DDR5)</td>
+                <td>5,290</td>
+            </tr>
+            <tr>
+                <td>記憶體 (RAM)</td>
+                <td>XPG 32GB DDR5-6400 CL32 (16G x 2)</td>
+                <td>4,699</td>
+            </tr>
+            <tr>
+                <td>CPU 散熱器</td>
+                <td>MSI MAG CORELIQUID A13 360 (水冷)</td>
+                <td>2,990</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>II. 儲存與顯示 (容量優先)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>品名</th>
+                <th>型號規格</th>
+                <th>備註</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>系統碟 (C:)</td>
+                <td>XPG GAMMIX S60 Pro 1TB (Gen4 NVMe)</td>
+                <td>系統與應用程式</td>
+            </tr>
+            <tr>
+                <td>資料/VM 碟 (D:)</td>
+                <td>XPG GAMMIX S60 Pro 2TB (Gen4 NVMe)</td>
+                <td>虛擬機、數據資料（雙硬碟隔離數據）</td>
+            </tr>
+            <tr>
+                <td>顯示卡 (VGA)</td>
+                <td>ZOTAC RTX 3060 Twin Edge 12GB</td>
+                <td class="status-ok">⭐ 關鍵優勢：12GB VRAM 容量</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>III. 電力、機殼與軟體</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>品名</th>
+                <th>型號規格</th>
+                <th>狀態</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>電源供應器 (PSU)</td>
+                <td>MSI MAG A750GL PCIE5 750W (金牌/ATX 3.0)</td>
+                <td class="status-ok">已確認</td>
+            </tr>
+            <tr>
+                <td>機殼 (Case)</td>
+                <td>Montech X5 (ATX 支援/高氣流網孔)</td>
+                <td class="status-ok">已確認</td>
+            </tr>
+            <tr>
+                <td>作業系統 (OS)</td>
+                <td>Windows 11 Pro</td>
+                <td class="status-ok">暫定 (支援 Hyper-V, RDP, BitLocker)</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <div class="total-box">
+        硬體零件總計 (參考原價屋報價): 約 NT$ 41,300 元
+    </div>
+
+    <div class="note">
+        <h3>💡 組裝前重要提示</h3>
+        <ul>
+            <li><strong>機殼相容性：</strong> 請務必購買 **Montech X5 (ATX)** 版本，以相容 MSI PRO Z790-P WIFI 主機板。</li>
+            <li><strong>BIOS 設定：</strong> 組裝後，請進入 BIOS **手動開啟 XMP**，以確保 RAM 跑滿 6400MHz 速度。</li>
+            <li><strong>水冷安裝：</strong> 建議將 360mm 冷排安裝在機殼頂部。</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
